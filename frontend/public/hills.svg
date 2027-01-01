@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#c0e8e4"/><stop offset="1" stop-color="#fff8d8"/>
+    </linearGradient>
+    <linearGradient id="far" x1=".3" y1=".2" x2=".7" y2="1">
+      <stop stop-color="#92ccad"/><stop offset="1" stop-color="#cbe297"/>
+    </linearGradient>
+    <linearGradient id="hill" x2=".25" y2="1">
+      <stop stop-color="#83cb90"/><stop offset="1" stop-color="#359b80"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#e2f4eb"/><stop offset=".27" stop-color="#e2f4eb" stop-opacity=".82"/>
+      <stop offset=".57" stop-color="#e2f4eb" stop-opacity="0"/>
+    </linearGradient>
+    <path id="tree" d="M0 0v-13h-12l7-13h-5l7-13h-4l8-21 8 21H5l7 13H7l7 13H3V0Z"/>
+    <g id="grove">
+      <use href="#tree" transform="translate(0,3) scale(.7)"/>
+      <use href="#tree" transform="translate(13,0) scale(1.05)"/>
+      <use href="#tree" transform="translate(30,4) scale(.55)"/>
+    </g>
+    <g id="tuft" stroke-linecap="round" stroke-width="2">
+      <path d="M0 0l-2-4M3 0l2-6M7 0l3-3"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h920v200H0z"/>
+  <circle cx="580" cy="82" r="53" fill="#fff6d1" opacity=".33"/>
+  <circle cx="580" cy="82" r="38" fill="#ffdb8d"/>
+  <path fill="#fff" opacity=".74" d="M306 70q4-10 24-10 7-19 30-15 19-38 55-25 17 6 20 23 25-6 34 12 27-2 31 15ZM794 48q5-9 22-9 10-16 27-12 17-32 52-20 16 6 19 22h6v19ZM510 97q3-8 17-7 4-9 16-8 19-24 39 3 20 0 22 12Z"/>
+  <g stroke="#32776e" stroke-linecap="round" stroke-width="2">
+    <path d="M634 39q6 0 9 6 1-7 8-9M608 24q5 0 7 4 2-5 6-6M664 55q5 0 7 4 2-5 7-6"/>
+  </g>
+  <path fill="#addcc6" d="M0 132Q133 115 286 124T466 103L511 77 560 119 606 100 653 70 740 128 814 101 875 60 920 92V200H0Z"/>
+  <path fill="url(#far)" d="M0 163C120 103 236 152 346 113S524 142 614 118 792 65 920 121V200H0Z"/>
+  <g fill="#559e89">
+    <use href="#grove" transform="translate(408,132) scale(.67)"/>
+    <use href="#grove" transform="translate(447,138) scale(.38)"/>
+    <use href="#grove" transform="translate(616,132) scale(.5)"/>
+    <use href="#grove" transform="translate(857,112) scale(.75)"/>
+  </g>
+  <path fill="#76bc8f" d="M0 147C165 124 270 130 355 122 497 105 559 175 693 149L920 128V200H0Z"/>
+  <path d="M739 89V24" stroke-width="3" stroke-linecap="round" stroke="#315f5a"/>
+  <path d="M740 26c22-11 28 11 54 2l-10 14 8 12c-24 8-30-13-52-2Z" fill="#ed7150"/>
+  <path d="M740 26c22-11 28 11 54 2-29 21-39 0-54 15Z" fill="#ff9871"/>
+  <path fill="url(#hill)" d="M338 200C520 172 610 123 691 94Q738 75 790 92C852 111 886 135 920 134V200Z"/>
+  <path fill="#a3d47f" d="M338 200C520 172 610 123 691 94Q738 75 790 92C727 77 696 109 641 140 609 158 561 184 538 200Z"/>
+  <path d="M737 87c-30 12-86 22-47 28 67 10 83 18 28 35-60 18-132 25-108 50h-87c18-37 126-42 177-59 50-17-7-12-32-24-24-11 43-22 65-30Z" fill="#fff0ba"/>
+  <g fill="#247f70">
+    <use href="#grove" transform="translate(501,174) scale(.78)"/>
+    <use href="#tree" transform="translate(557,164) scale(.5)"/>
+    <use href="#grove" transform="translate(780,124) scale(.66)"/>
+    <use href="#tree" transform="translate(834,134) scale(.94)"/>
+  </g>
+  <path fill="#3a9c7d" d="M0 191Q165 207 301 163T536 200H0ZM693 200Q807 165 920 97V200Z"/>
+  <g fill="#1c796b">
+    <use href="#grove" transform="translate(372,181) scale(1.12)"/>
+    <use href="#grove" transform="translate(836,173) scale(1.35)"/>
+    <use href="#tree" transform="translate(902,164) scale(1.8)"/>
+  </g>
+  <path fill="#176858" d="M0 200C197 123 363 170 493 200ZM690 200Q810 144 920 151V200Z"/>
+  <g fill="#125949">
+    <use href="#grove" transform="translate(887,204) scale(1.6)"/>
+    <use href="#tree" transform="translate(846,188) scale(1.05)"/>
+  </g>
+  <g stroke="#b4df8c">
+    <use href="#tuft" x="751" y="160"/><use href="#tuft" x="769" y="155"/>
+    <use href="#tuft" x="657" y="183"/><use href="#tuft" x="811" y="134"/>
+    <use href="#tuft" x="613" y="148"/><use href="#tuft" x="599" y="153"/>
+  </g>
+  <path fill="url(#fade)" d="M0 0h920v200H0z"/>
+</svg>
